@@ -1,9 +1,3 @@
-//
-//  ViewController.swift
-//  Egg Timer
-//
-//  Created by Muhamed Alkhatib on 21/08/2020.
-//
 
 import UIKit
 import AVFoundation
